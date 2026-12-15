@@ -1,0 +1,12 @@
+{
+  "server_name": "NAHA Fabric",
+  "server_type": "Fabric",
+  "latest_mrpack": "fabric-latest.mrpack",
+  "fingerprint": "b7df46111ea59bef3f1b60e20da1495f5b443631ccae7f4b188018645be6e854",
+  "version": "0.1.10",
+  "last_updated": "2025-10-08T05:59:23.392Z",
+  "description": "Fabric modpack for NAHA Minecraft server",
+  "download_url": "https://github.com/perlytiara/NAHA-Minecraft-Modpacks/releases/download/Latest/NAHA-Fabric-1.21.8-0.1.10.mrpack",
+  "server_ip": "145.239.131.178",
+  "server_port": 25568
+}
